@@ -14,27 +14,31 @@ A platform is necessary to aid those in need as well as those ready to share the
 
 ## Application components
 - Application has backend, frontend and database.
-- Backend
+- **Backend**
    * Backend is developed using Python (Flask) where APIs and database models are defined.
    * Authentication is also handled in the same framework.
    * It has the REST API architecture that helps us to query the details of the requests, responses and data stored.
    * Here, we are using FHIR MedicationRequest object to store the prescription details provided by the consumer.
-- Frontend
+- **Frontend**
    * Frontend is developed using ReactJs.
    * Both Supplier and Consumer has different login and registration checks even though the pages are single.
    * Supplier
       * The supplier might complete a form to publicise the specifics of the excess medicament. In the supplier view, the published medicine details are displayed in a table. The supplier also has a table that indicates the specifics of the Consumer's request for the drug. Supplier may access the request's information as well as the prescription, which he can accept, deny, or return back.
    * Consumer
       * Consumers search for extra drugs based on their area. The location is retrieved from the database based on the locations filled out by every supplier. When Consumer choose the place, a table containing all of the medicine appears for that location. The consumer can check the medicine's information and submit a request by submitting the prescription. There is a table below, consumers may see all of the requests that have been made.
-- Database
+- **Database**
    * We used postgresql in docker for the database.
-
-
-
+- **Deployment**
+        - Web application is deployed into `Azure` 
+        - `Azure` services 
+            - Container Apps
+            - Azure Container Registry
+            - PostgreSQL service.
 
 ## Furture work
-- Consumer requesting for the medicine and supplier looking at it and ping him.
-- If supplier cannot provide the required amount of tablets and willing to share split.
-- Accepting prescription as image instead of filled out form.
+- The consumer posts the request for the drug, and suppliers will look for or search for the medicine to share, and if a match occurs, the consumer will be contacted.
+- If the supplier is unable to supply the requisite number of medicine but is ready to provide a minimum number.
+- Accepting prescription as an image rather than a filled-out form.
 
-Designed and developed a web application to provide a platform for sharing surplus medicines to those in need.
+
+## Snapshots
