@@ -28,13 +28,13 @@ A platform is necessary to aid those in need as well as those ready to share the
    * Consumer
       * Consumers search for extra drugs based on their area. The location is retrieved from the database based on the locations filled out by every supplier. When Consumer choose the place, a table containing all of the medicine appears for that location. The consumer can check the medicine's information and submit a request by submitting the prescription. There is a table below, consumers may see all of the requests that have been made.
 - **Database**
-   * We used postgresql in docker for the database.
+   * We used postgreSQL in docker for the database.
 - **Deployment**
-        * Web application is deployed into `Azure` 
-        * `Azure` services 
-            * Container Apps
-            * Azure Container Registry
-            * PostgreSQL service.
+   * Web application is deployed into `Azure` 
+   * `Azure` services 
+       * Container Apps
+       * Azure Container Registry
+       * PostgreSQL service.
 - *How to run the application*
   * Database 
      * It can be started by running the `docker compose up` using the docker-compose.yml
@@ -42,10 +42,10 @@ A platform is necessary to aid those in need as well as those ready to share the
      * We need to install node_modules which can be done using `npm install`. Once it is done we can start the application `npm start`.
   * Backend
      * We need to install the requirements `pip3 install -r requirements.txt`. Once it is done run `python3 run.py` which will create all the tables. 
-     * Note - If it did not create the tables, please check the postgres URL in `setup.py`
+     * Note - If it did not create the tables, please check the Postgres URL in `setup.py`
 
 
-## Furture work
+## Future work
 - The consumer posts the request for the drug, and suppliers will look for or search for the medicine to share, and if a match occurs, the consumer will be contacted.
 - If the supplier is unable to supply the requisite number of medicine but is ready to provide a minimum number.
 - Accepting prescription as an image rather than a filled-out form.
