@@ -30,11 +30,11 @@ A platform is necessary to aid those in need as well as those ready to share the
 - **Database**
    * We used postgresql in docker for the database.
 - **Deployment**
-        - Web application is deployed into `Azure` 
-        - `Azure` services 
-            - Container Apps
-            - Azure Container Registry
-            - PostgreSQL service.
+        * Web application is deployed into `Azure` 
+        * `Azure` services 
+            * Container Apps
+            * Azure Container Registry
+            * PostgreSQL service.
 - *How to run the application*
   * Database 
      * It can be started by running the `docker compose up` using the docker-compose.yml
